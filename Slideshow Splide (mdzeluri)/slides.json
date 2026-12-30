@@ -1,0 +1,27 @@
+[
+    {
+        "image": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1000&q=80",
+        "title": "Black Sabbath – ჟანრის დასაბამი",
+        "description": "1970 წელს ბირმინგემში ჩამოყალიბებულმა ჯგუფმა მძიმე რიფებითა და მისტიკური ტექსტებით საფუძველი ჩაუყარა ჰევი მეტალს."
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?auto=format&fit=crop&w=1000&q=80",
+        "title": "Metallica – თრეშ მეტალის ეპოქა",
+        "description": "სწრაფი ტემპი, აგრესიული გიტარის სოლოები და საკულტო ალბომები, რომლებმაც მძიმე მუსიკა მსოფლიო სტადიონებზე გაიყვანა."
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=1000&q=80",
+        "title": "Iron Maiden – NWOBHM-ის ლიდერები",
+        "description": "ბრიტანული მეტალის გიგანტები, რომლებიც ცნობილია თეატრალური შოუებით, ტყუპი გიტარის ჰარმონიებითა და მელოდიურობით."
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=80",
+        "title": "Slayer – უკომპრომისო სისწრაფე",
+        "description": "ექსტრემალური მეტალის პიონერები, რომელთა მძიმე ჟღერადობამ უდიდესი გავლენა მოახდინა დეზ და ბლექ მეტალის განვითარებაზე."
+    },
+    {
+        "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=80",
+        "title": "Tool – პროგრესული განზომილება",
+        "description": "რთული რიტმული სტრუქტურები, ფსიქოდელიური ატმოსფერო და ფილოსოფიური ტექსტები თანამედროვე მძიმე მუსიკაში."
+    }
+]

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>მძიმე მუსიკის ლეგენდები | Splide გალერეა</title>
+    
+    <!-- Splide CSS (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+    
+    <!-- საკუთარი სტილები -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>მძიმე მუსიკის <span>ლეგენდები</span></h1>
+            <p>გალერეა აწყობილია Splide.js-ისა და JSON მონაცემების გამოყენებით</p>
+        </header>
+
+        <!-- მთავარი სლაიდერი -->
+        <section id="main-slider" class="splide" aria-label="მძიმე მუსიკის გალერეა">
+            <div class="splide__track">
+                <ul class="splide__list" id="main-list">
+                    <!-- სლაიდები ჩაიტვირთება script.js-ით -->
+                </ul>
+            </div>
+        </section>
+
+        <!-- თამბნეილების (მინიატურების) სლაიდერი -->
+        <section id="thumbnail-slider" class="splide" aria-label="გალერეის მინიატურები">
+            <div class="splide__track">
+                <ul class="splide__list" id="thumbnail-list">
+                    <!-- მინიატურები ჩაიტვირთება script.js-ით -->
+                </ul>
+            </div>
+        </section>
+    </div>
+
+    <!-- Splide JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    
+    <!-- საკუთარი JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
